@@ -1,0 +1,506 @@
+[
+    {
+        "thread_id": "mock-thread-1",
+        "subject": "Final Round Interview Availability",
+        "messages": [
+            {
+                "id": "mock-msg-1-1",
+                "sender": "recruiter@stripe.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-28T01:05:06.536652Z",
+                "snippet": "Hi \u2014 just following up to schedule your final round interview.",
+                "body": "Hi \u2014 just following up to schedule your final round interview. Are you available this Thursday or Friday afternoon? Please confirm by tomorrow so we can finalize the panel.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-2",
+        "subject": "Re: Research Draft Feedback Needed",
+        "messages": [
+            {
+                "id": "mock-msg-2-1",
+                "sender": "professor.lee@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T09:36:06.536652Z",
+                "snippet": "Thanks for sending your draft.",
+                "body": "Thanks for sending your draft. I\u2019ve added comments and would like to discuss revisions before Friday\u2019s submission deadline. Can you meet tomorrow morning?",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-3",
+        "subject": "Offer Deadline Reminder",
+        "messages": [
+            {
+                "id": "mock-msg-3-1",
+                "sender": "recruiting@openai.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T08:29:06.536652Z",
+                "snippet": "This is a reminder that your offer decision deadline is in two days.",
+                "body": "This is a reminder that your offer decision deadline is in two days. Please let us know if you have any outstanding questions before confirming your decision.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-4",
+        "subject": "Fall 2026 Course Registration Opens Soon",
+        "messages": [
+            {
+                "id": "mock-msg-4-1",
+                "sender": "registrar@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-26T02:50:06.536652Z",
+                "snippet": "Registration for Fall 2026 courses opens next Monday at 8:00 AM.",
+                "body": "Registration for Fall 2026 courses opens next Monday at 8:00 AM. Please review your advising requirements and clear any holds in advance.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-5",
+        "subject": "Treasurer Meeting Schedule",
+        "messages": [
+            {
+                "id": "mock-msg-5-1",
+                "sender": "clubfinance@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-29T11:12:06.536652Z",
+                "snippet": "Hi! Can we confirm a time this week to review the budget proposal",
+                "body": "Hi! Can we confirm a time this week to review the budget proposal before submitting it to student activities?",
+                "is_outbound": false
+            },
+            {
+                "id": "mock-msg-5-2",
+                "sender": "student@college.edu (ME)",
+                "recipients": [
+                    "clubfinance@college.edu"
+                ],
+                "timestamp": "2026-03-29T16:09:06.536652Z",
+                "snippet": "Sounds good! How about Wednesday at 2 PM? What works for you?",
+                "body": "Sounds good! How about Wednesday at 2 PM? What works for you?",
+                "is_outbound": true
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-6",
+        "subject": "New Grade Posted: CS1780",
+        "messages": [
+            {
+                "id": "mock-msg-6-1",
+                "sender": "canvas@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-29T06:27:06.536652Z",
+                "snippet": "A new grade has been posted for Assignment 3.",
+                "body": "A new grade has been posted for Assignment 3. Please log into Canvas to review feedback.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-7",
+        "subject": "Reminder: Product Design Workshop Tomorrow",
+        "messages": [
+            {
+                "id": "mock-msg-7-1",
+                "sender": "workshop@innovationhub.org",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-25T09:38:06.536652Z",
+                "snippet": "Reminder that you signed up for the Product Design Sprint workshop tomorrow at 3 PM.",
+                "body": "Reminder that you signed up for the Product Design Sprint workshop tomorrow at 3 PM. Let us know if you can no longer attend.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-8",
+        "subject": "Application Portal Closing Soon",
+        "messages": [
+            {
+                "id": "mock-msg-8-1",
+                "sender": "applications@fellowship.org",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T14:44:06.536652Z",
+                "snippet": "The fellowship application portal will close in 5 days.",
+                "body": "The fellowship application portal will close in 5 days. Please ensure all required documents are uploaded.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-9",
+        "subject": "Applications Open for Harvard Undergraduate Collar Scholars! \ud83d\udc36\u2728",
+        "messages": [
+            {
+                "id": "mock-msg-9-1",
+                "sender": "hucs@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-26T19:22:06.536652Z",
+                "snippet": "Hi everyone! Applications are officially open for Harvard Undergraduate Collar Scholars (HUCS)!",
+                "body": "Hi everyone! Applications are officially open for Harvard Undergraduate Collar Scholars (HUCS)! We are a new club partnered with Canine Companions to help raise service dogs. We\u2019re looking for board members, puppy raisers, pet sitters, and general volunteers. Join us in shaping HUCS from the start!",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-10",
+        "subject": "\ud83d\udd25 48-Hour Flash Sale on Electronics",
+        "messages": [
+            {
+                "id": "mock-msg-10-1",
+                "sender": "deals@amazon.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-29T22:01:06.536652Z",
+                "snippet": "Don\u2019t miss out on limited-time discounts on headphones, monitors, and more.",
+                "body": "Don\u2019t miss out on limited-time discounts on headphones, monitors, and more. Shop now and save up to 40%.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-11",
+        "subject": "Top 10 AI Articles This Week",
+        "messages": [
+            {
+                "id": "mock-msg-11-1",
+                "sender": "newsletter@medium.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-23T04:16:06.536652Z",
+                "snippet": "Catch up on the most-read AI stories this week, curated just for you.",
+                "body": "Catch up on the most-read AI stories this week, curated just for you.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-12",
+        "subject": "Weekend Things to Do Near You",
+        "messages": [
+            {
+                "id": "mock-msg-12-1",
+                "sender": "events@citylife.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-31T18:33:06.536652Z",
+                "snippet": "Explore concerts, pop-ups, and food festivals happening this weekend.",
+                "body": "Explore concerts, pop-ups, and food festivals happening this weekend.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-13",
+        "subject": "Discover Your Weekly Mix \ud83c\udfa7",
+        "messages": [
+            {
+                "id": "mock-msg-13-1",
+                "sender": "promo@spotify.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-25T13:57:06.536652Z",
+                "snippet": "Your personalized Weekly Mix is ready! Stream now.",
+                "body": "Your personalized Weekly Mix is ready! Stream now.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-14",
+        "subject": "5 People Viewed Your Profile",
+        "messages": [
+            {
+                "id": "mock-msg-14-1",
+                "sender": "updates@linkedin.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-25T00:04:06.536652Z",
+                "snippet": "See who\u2019s checking out your profile and grow your network today.",
+                "body": "See who\u2019s checking out your profile and grow your network today.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-15",
+        "subject": "Team Project Check-in",
+        "messages": [
+            {
+                "id": "mock-msg-15-1",
+                "sender": "teammate1@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-30T10:14:22.123456Z",
+                "snippet": "Hey, when should we sync next on the project?",
+                "body": "Hey, when should we sync next on the project? We should probably align before the weekend.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-16",
+        "subject": "Reminder: Tuition Payment Due",
+        "messages": [
+            {
+                "id": "mock-msg-16-1",
+                "sender": "billing@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-28T07:45:11.654321Z",
+                "snippet": "Your tuition payment is due soon.",
+                "body": "This is a reminder that your tuition payment is due in 4 days. Please ensure payment is completed to avoid late fees.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-17",
+        "subject": "Coffee Chat Follow-up",
+        "messages": [
+            {
+                "id": "mock-msg-17-1",
+                "sender": "alum@company.com",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T13:22:45.987654Z",
+                "snippet": "Great chatting earlier!",
+                "body": "Great chatting earlier! Let me know if you'd like an intro to anyone on the team.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-18",
+        "subject": "Group Study Session Tonight",
+        "messages": [
+            {
+                "id": "mock-msg-18-1",
+                "sender": "classmate@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T16:05:33.222111Z",
+                "snippet": "We’re meeting tonight at 8 PM.",
+                "body": "We’re meeting tonight at 8 PM in the library for a study session. Join if you're free!",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-19",
+        "subject": "Internship Application Update",
+        "messages": [
+            {
+                "id": "mock-msg-19-1",
+                "sender": "careers@startup.io",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-31T11:59:59.999999Z",
+                "snippet": "Your application status has changed.",
+                "body": "We’ve reviewed your application and will be in touch shortly regarding next steps.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-20",
+        "subject": "Dinner Plans?",
+        "messages": [
+            {
+                "id": "mock-msg-20-1",
+                "sender": "friend@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-30T18:44:10.333222Z",
+                "snippet": "Want to grab dinner later?",
+                "body": "Hey! Want to grab dinner later tonight or tomorrow?",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-21",
+        "subject": "Assignment 4 Released",
+        "messages": [
+            {
+                "id": "mock-msg-21-1",
+                "sender": "cs1780@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T02:15:00.000000Z",
+                "snippet": "Assignment 4 is now available.",
+                "body": "Assignment 4 has been released. Please check the course website for details and deadlines.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-22",
+        "subject": "Meeting Rescheduled",
+        "messages": [
+            {
+                "id": "mock-msg-22-1",
+                "sender": "advisor@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-29T09:10:05.111222Z",
+                "snippet": "We need to reschedule our meeting.",
+                "body": "Something came up—can we reschedule our meeting to Thursday afternoon?",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-23",
+        "subject": "Hackathon Registration Confirmation",
+        "messages": [
+            {
+                "id": "mock-msg-23-1",
+                "sender": "hackathon@techfest.org",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-28T15:30:45.888777Z",
+                "snippet": "You're officially registered!",
+                "body": "You're officially registered for the Spring Hackathon. More details will follow soon.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-24",
+        "subject": "Lab Equipment Pickup",
+        "messages": [
+            {
+                "id": "mock-msg-24-1",
+                "sender": "labmanager@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T08:12:34.456789Z",
+                "snippet": "Your equipment is ready.",
+                "body": "Your requested lab equipment is ready for pickup. Please collect it before Friday.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-25",
+        "subject": "Re: Budget Draft Review",
+        "messages": [
+            {
+                "id": "mock-msg-25-1",
+                "sender": "clubfinance@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-04-01T17:55:21.321654Z",
+                "snippet": "Wednesday at 2 PM works!",
+                "body": "Wednesday at 2 PM works great. Let’s meet then to finalize everything.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-26",
+        "subject": "Gym Membership Renewal",
+        "messages": [
+            {
+                "id": "mock-msg-26-1",
+                "sender": "fitness@campusrec.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-27T20:20:20.202020Z",
+                "snippet": "Your membership expires soon.",
+                "body": "Your gym membership expires in 3 days. Renew now to maintain access.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-27",
+        "subject": "Peer Recommendation Request",
+        "messages": [
+            {
+                "id": "mock-msg-27-1",
+                "sender": "friend2@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-31T12:40:55.101010Z",
+                "snippet": "Could you write me a quick recommendation?",
+                "body": "Hey! Would you be able to write me a short recommendation for this program? Deadline is in a few days.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-28",
+        "subject": "Library Book Due Reminder",
+        "messages": [
+            {
+                "id": "mock-msg-28-1",
+                "sender": "library@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-31T06:06:06.060606Z",
+                "snippet": "Your borrowed book is due soon.",
+                "body": "Reminder: Your borrowed book is due in 2 days. Please return or renew it.",
+                "is_outbound": false
+            }
+        ]
+    },
+    {
+        "thread_id": "mock-thread-29",
+        "subject": "Startup Info Session Tomorrow",
+        "messages": [
+            {
+                "id": "mock-msg-29-1",
+                "sender": "entrepreneurship@college.edu",
+                "recipients": [
+                    "student@college.edu"
+                ],
+                "timestamp": "2026-03-30T14:14:14.141414Z",
+                "snippet": "Join us for an info session tomorrow.",
+                "body": "Join us for a startup info session tomorrow at 5 PM featuring alumni founders.",
+                "is_outbound": false
+            }
+        ]
+    }
+]

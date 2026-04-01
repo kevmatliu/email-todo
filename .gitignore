@@ -1,0 +1,6 @@
+secrets/
+interaction_logs/
+**/__pycache__/**
+*.db
+frontend/node_modules
+venv/
